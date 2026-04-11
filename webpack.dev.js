@@ -1,14 +1,11 @@
-const {merge} = require("webpack-merge");
-const common = require("./webpack.common.js");
+const { merge } = require("webpack-merge");
+const common = require("./webpack.common");
 
-module.export = merge(common,{
-    mode: "development",
-    devtool: "inline-source-map",
-
-    devServer: {
-        static: "./dist",
-        hot: true,
-        open: true,
-        port: 3000,
-    },
+module.exports = merge(common, {
+  mode: "development",
+  devtool: "inline-source-map",
+  devServer: {
+    watchFiles: ["./src/template.html"],
+    static: "./dist",
+  },
 });

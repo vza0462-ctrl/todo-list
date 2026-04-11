@@ -1,12 +1,6 @@
-const {merge} = require("webpack-merge");
-const common = require("./webpack.common.js");
+const { merge } = require("webpack-merge");
+const common = require("./webpack.common");
 
 module.exports = merge(common, {
-    mode: "production",
-
-    optimization: {
-        splitChunks: {
-        chunks: "all",
-        },
-    },
+  mode: "production",
 });

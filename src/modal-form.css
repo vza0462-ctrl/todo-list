@@ -1,0 +1,89 @@
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(23, 36, 33, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: linear-gradient(180deg, #fffdf8, #f4eee3);
+  padding: 26px;
+  width: 320px;
+  border-radius: 22px;
+  border: 1px solid rgba(31, 111, 95, 0.12);
+  box-shadow: 0 28px 44px rgba(23, 36, 33, 0.18);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.modal-box h2 {
+  margin: 0 0 18px;
+  color: #154d43;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #154d43;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid rgba(31, 111, 95, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: rgba(31, 111, 95, 0.45);
+  box-shadow: 0 0 0 4px rgba(31, 111, 95, 0.12);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.save-pro {
+  background: linear-gradient(135deg, #1f6f5f, #2d8a77);
+  color: #fffaf2;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(31, 111, 95, 0.22);
+}
+
+.close-modal {
+  background: rgba(255, 255, 255, 0.9);
+  color: #20312d;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.save-pro:hover {
+  transform: translateY(-1px);
+}
+
+.close-modal:hover {
+  transform: translateY(-1px);
+}
